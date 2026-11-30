@@ -44,7 +44,7 @@ for yi, k in zip(y, order):
     ax.errorbar(m+rs, yi, xerr=[[max(0, m+rs-lo)],[max(0, hi-m-rs)]], fmt="none", ecolor="#a83232", elinewidth=1.1, capsize=2.5)
     ax.text(hi+0.8, yi, f"{m+rs:.1f}", va="center", fontsize=7)
 ax.set_yticks(y); ax.set_yticklabels([lab[k] for k in order], fontsize=7.2)
-ax.set_xlabel("New leaks avoided per year, Titas network (thousands; tau = 1 yr)", fontsize=8); ax.tick_params(axis="x", labelsize=7.5)
+ax.set_xlabel("New leaks avoided per year, TGTD network (thousands; tau = 1 yr)", fontsize=8); ax.tick_params(axis="x", labelsize=7.5)
 for s in ("top","right"): ax.spines[s].set_visible(False)
 ax.legend(fontsize=7.5, frameon=False, loc="lower right")
 fig.tight_layout(); import os; os.makedirs("figures", exist_ok=True)
